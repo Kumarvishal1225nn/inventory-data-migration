@@ -1,0 +1,14 @@
+digraph A { rankdir=LR; graph [fontname="Helvetica", pad=0.3, nodesep=0.5];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#e8eef7"];
+src [label="Legacy CSV extracts\nsuppliers | products | stores\nstock on hand | movements", fillcolor="#fde2e1"];
+stg [label="Staging (stg_*)\nraw copy, all TEXT\nnever modified"];
+ref [label="Reference maps\ncategory | UOM", shape=folder, fillcolor="#fff4d6"];
+etl [label="Transform\nTR-01 .. TR-15\n(Python + SQL)"];
+tgt [label="Target model\ndim_supplier | dim_product\ndim_store | fact_stock_*\nxref_* (audit)", fillcolor="#dff3e8"];
+exc [label="dq_exception_log", shape=cylinder, fillcolor="#fff4d6"];
+vr [label="Validation SQL\nVR-01 .. VR-14"];
+rc [label="Reconciliation SQL\nRC01 .. RC09"];
+uat [label="UAT evidence\n& sign-off", fillcolor="#dff3e8"];
+pbi [label="Power BI\nKPI dashboard", fillcolor="#dff3e8"];
+src -> stg -> etl -> tgt; ref -> etl; etl -> exc; tgt -> vr -> uat; tgt -> rc -> uat; stg -> rc;
+tgt -> pbi; exc -> pbi; }

@@ -1,0 +1,16 @@
+digraph G {
+rankdir=LR; graph [fontname="Helvetica", fontsize=16, labelloc=t, label="AS-IS: Replenishment & Stock Control (red = pain point)", pad=0.3, nodesep=0.4, ranksep=0.35];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, width=2.1];
+edge [color="#666666"];
+n0 [label="1. Store manager walks\nthe aisles and notices\nlow stock\n[Store Mgr]", fillcolor="#e8eef7"];
+n1 [label="2. Checks stock in\nspreadsheet (may be out\nof date / negative)\n[Store Mgr]", fillcolor="#fde2e1"];
+n0 -> n1;
+n2 [label="3. Phones supplier\n(finds number in any of\n2-3 supplier records)\n[Store Mgr]", fillcolor="#fde2e1"];
+n1 -> n2;
+n3 [label="4. Places order\nverbally; notes it in a\nregister\n[Store Mgr]", fillcolor="#e8eef7"];
+n2 -> n3;
+n4 [label="5. Goods arrive; receipt\nkeyed into legacy tool\nlater (sometimes days)\n[Store staff]", fillcolor="#fde2e1"];
+n3 -> n4;
+n5 [label="6. Monthly: staff\ncompile Excel stock\nreport manually (~2\ndays)\n[Head office]", fillcolor="#fde2e1"];
+n4 -> n5;
+}

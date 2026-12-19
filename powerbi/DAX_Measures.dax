@@ -1,0 +1,96 @@
+// =====================================================================
+// FreshKart Inventory KPI Dashboard - DAX measures
+// Model: fact_stock_on_hand, fact_stock_movement, dq_exception_log,
+//        dim_product, dim_store, dim_supplier, dim_date
+// Relationships (single direction, many-to-one):
+//   fact_stock_on_hand[product_key] -> dim_product[product_key]
+//   fact_stock_on_hand[store_key]   -> dim_store[store_key]
+//   fact_stock_movement[product_key]-> dim_product[product_key]
+//   fact_stock_movement[store_key]  -> dim_store[store_key]
+//   fact_stock_movement[txn_date]   -> dim_date[date]
+//   dim_product[supplier_key]       -> dim_supplier[supplier_key]
+// Create an empty table "_Measures" and store all measures there.
+// =====================================================================
+
+// ---------- Page 1 : Inventory Health --------------------------------
+Total Units =
+    SUM ( fact_stock_on_hand[qty_on_hand] )
+
+Stock Value (INR) =
+    SUMX (
+        fact_stock_on_hand,
+        fact_stock_on_hand[qty_on_hand] * RELATED ( dim_product[unit_cost] )
+    )
+
+SKU Locations =
+    COUNTROWS ( fact_stock_on_hand )               // store x SKU combinations
+
+Stock-out Count =
+    CALCULATE ( [SKU Locations], fact_stock_on_hand[qty_on_hand] = 0 )
+
+Stock-out % =
+    DIVIDE ( [Stock-out Count], [SKU Locations] )
+
+Below Reorder Count =
+    COUNTROWS (
+        FILTER (
+            fact_stock_on_hand,
+            fact_stock_on_hand[qty_on_hand] < RELATED ( dim_product[reorder_level] )
+        )
+    )
+
+Below Reorder % =
+    DIVIDE ( [Below Reorder Count], [SKU Locations] )
+
+Stock Accuracy % =                                   // counted qty = movement balance
+    DIVIDE (
+        CALCULATE (
+            [SKU Locations],
+            fact_stock_on_hand[qty_source] = "COUNTED",
+            FILTER ( fact_stock_on_hand,
+                     fact_stock_on_hand[qty_on_hand] = fact_stock_on_hand[system_qty] )
+        ),
+        [SKU Locations]
+    )
+
+Count Variance (Units) =
+    SUMX (
+        FILTER ( fact_stock_on_hand, fact_stock_on_hand[qty_source] = "COUNTED" ),
+        fact_stock_on_hand[qty_on_hand] - fact_stock_on_hand[system_qty]
+    )
+
+Net Movement Qty =
+    SUM ( fact_stock_movement[qty] )
+
+Units Sold =
+    - CALCULATE ( SUM ( fact_stock_movement[qty] ), fact_stock_movement[txn_type] = "SALE" )
+
+Active SKUs =
+    DISTINCTCOUNT ( fact_stock_on_hand[product_key] )
+
+// ---------- Page 2 : Migration Data Quality ---------------------------
+Legacy Rows = 2212                                  // suppliers 73 + products 538 + stock 1,601
+                                                     // (or COUNTROWS of the stg_* tables if imported)
+
+Exceptions = COUNTROWS ( dq_exception_log )
+
+Rows With Issues =
+    CALCULATE (
+        DISTINCTCOUNT ( dq_exception_log[source_key] ),
+        NOT ( LEFT ( dq_exception_log[source_key], 4 ) = "NEW|" )
+    )
+
+Clean-on-Arrival % =
+    DIVIDE ( [Legacy Rows] - [Rows With Issues], [Legacy Rows] )
+
+High Severity Exceptions =
+    CALCULATE ( [Exceptions], dq_exception_log[severity] = "HIGH" )
+
+Duplicates Merged =
+    CALCULATE ( [Exceptions], dq_exception_log[action_taken] = "MERGED" )
+
+Records Rejected =
+    CALCULATE ( [Exceptions], dq_exception_log[action_taken] = "REJECTED" )
+
+Suppliers Before = 73
+Suppliers After  = CALCULATE ( COUNTROWS ( dim_supplier ), dim_supplier[is_placeholder] = 0 )

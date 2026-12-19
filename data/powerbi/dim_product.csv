@@ -1,0 +1,521 @@
+product_key,sku,product_name,category,uom,unit_cost,cost_status,reorder_level,reorder_status,supplier_key
+1,SKU-10001,Banana 1kg,Fresh Produce,KG,111.82,OK,30,DEFAULTED,1
+2,SKU-10002,Green Chilli 1kg,Fresh Produce,KG,75.19,OK,50,OK,24
+3,SKU-10003,Floor Cleaner 5kg,Home Care,KG,61.5,OK,50,OK,1
+4,SKU-10004,Toor Dal 2kg,Staples,KG,54.01,OK,30,OK,1
+5,SKU-10005,Cola 200ml,Beverages,LTR,23.69,OK,25,OK,46
+6,SKU-10006,Hair Oil Large,Personal Care,EA,40.29,OK,20,OK,40
+7,SKU-10007,Cream Biscuits Pack of 4,Snacks,EA,48.31,OK,30,OK,17
+8,SKU-10008,Fresh Cream Large,Dairy,EA,139.77,OK,40,OK,15
+9,SKU-10009,Fresh Cream 500g,Dairy,KG,84.82,OK,20,OK,47
+10,SKU-10010,Toothpaste Family Pack,Personal Care,EA,19.41,OK,40,OK,43
+11,SKU-10011,Frozen Peas 5kg,Frozen,KG,83.67,OK,15,DEFAULTED,14
+12,SKU-10012,Potato Chips 100g,Snacks,EA,50.93,OK,20,OK,26
+13,SKU-10013,Ice Cream Tub Pack of 4,Frozen,EA,41.52,OK,40,OK,41
+14,SKU-10014,Chicken Nuggets 200g,Frozen,EA,102.33,OK,50,OK,30
+15,SKU-10015,Floor Cleaner 100g,Home Care,EA,137.24,OK,20,DEFAULTED,24
+16,SKU-10016,Potato Chips Large,Snacks,EA,127.98,OK,15,OK,9
+17,SKU-10017,Garbage Bags Pack of 4,Home Care,EA,37.06,OK,20,OK,31
+18,SKU-10018,Potato Chips Small,Snacks,EA,53.71,OK,10,OK,9
+19,SKU-10019,Apple 500g,Fresh Produce,KG,84.09,OK,10,OK,16
+20,SKU-10020,Onion 500g,Fresh Produce,KG,132.01,OK,30,OK,31
+21,SKU-10021,Frozen Peas 200g,Frozen,EA,47.68,OK,25,OK,38
+22,SKU-10022,Frozen Parathas Family Pack,Frozen,EA,58.56,OK,40,OK,44
+23,SKU-10023,Garbage Bags Pack of 4 V7,Home Care,EA,30.74,OK,20,DEFAULTED,20
+24,SKU-10024,Nachos Family Pack,Snacks,EA,28.87,OK,50,OK,13
+25,SKU-10025,Cheese Slices Pack of 4,Dairy,EA,,MISSING,25,DEFAULTED,22
+26,SKU-10026,Butter 2L,Dairy,LTR,172.32,OK,15,OK,49
+27,SKU-10027,Orange Juice 200ml,Beverages,LTR,63.41,OK,10,OK,16
+28,SKU-10028,Face Wash 200g,Personal Care,EA,,MISSING,50,OK,15
+29,SKU-10029,Toothpaste Pack of 4,Personal Care,EA,85.9,OK,20,DEFAULTED,11
+30,SKU-10030,Toned Milk 5kg,Dairy,KG,42.45,OK,20,OK,5
+31,SKU-10031,Orange Juice Large,Beverages,EA,85.88,OK,15,OK,13
+32,SKU-10032,Detergent Powder 100g,Home Care,EA,195.71,OK,15,OK,21
+33,SKU-10033,Shampoo 100g,Personal Care,EA,65.03,OK,30,OK,45
+34,SKU-10034,Dishwash Bar 5kg,Home Care,KG,199.39,OK,10,OK,48
+35,SKU-10035,Detergent Powder 500g,Home Care,KG,10.66,OK,25,OK,42
+36,SKU-10036,Instant Coffee 200ml,Beverages,LTR,118.55,OK,30,OK,49
+37,SKU-10037,Green Tea Large,Beverages,EA,70.88,OK,30,OK,38
+38,SKU-10038,Frozen Parathas 1kg,Frozen,KG,54.09,OK,40,OK,52
+39,SKU-10039,Poha 2kg,Staples,KG,71.11,OK,20,DEFAULTED,16
+40,SKU-10040,Shampoo Large,Personal Care,EA,16.59,OK,30,OK,30
+41,SKU-10041,Ghee 100g,Dairy,EA,57.18,OK,15,OK,46
+42,SKU-10042,Green Chilli 5kg,Fresh Produce,KG,85.63,OK,20,OK,51
+43,SKU-10043,Ice Cream Tub 1kg,Frozen,KG,187.64,OK,30,OK,9
+44,SKU-10044,Wheat Atta 1kg,Staples,KG,46.4,OK,10,OK,42
+45,SKU-10045,Chicken Nuggets 100g,Frozen,EA,37.87,OK,15,OK,46
+46,SKU-10046,Fresh Cream 1kg,Dairy,KG,,MISSING,40,OK,18
+47,SKU-10047,Frozen Parathas Small,Frozen,EA,126.57,OK,10,OK,36
+48,SKU-10048,Cookies Family Pack,Snacks,EA,83.94,OK,20,DEFAULTED,25
+49,SKU-10049,Fresh Cream 500g V8,Dairy,KG,46.02,OK,40,OK,44
+50,SKU-10050,Detergent Powder Large,Home Care,EA,95.52,OK,25,OK,24
+51,SKU-10051,Butter 500g,Dairy,KG,71.38,OK,25,DEFAULTED,1
+52,SKU-10052,Cookies Pack of 4,Snacks,EA,131.37,OK,15,OK,49
+53,SKU-10053,Tomato 2kg,Fresh Produce,KG,40.8,OK,20,OK,47
+54,SKU-10054,Face Wash 200g V8,Personal Care,EA,53.02,OK,20,DEFAULTED,48
+55,SKU-10055,Frozen Corn 1kg,Frozen,KG,50.68,OK,30,OK,31
+56,SKU-10056,Curd 200g,Dairy,EA,23.94,OK,10,OK,12
+57,SKU-10057,Curd Family Pack,Dairy,EA,82.05,OK,15,OK,26
+58,SKU-10058,Toor Dal 5kg,Staples,KG,80.06,OK,50,OK,6
+59,SKU-10059,Green Tea 500ml,Beverages,LTR,66.93,OK,30,OK,27
+60,SKU-10060,Mango Drink 1L,Beverages,LTR,56.59,OK,20,OK,2
+61,SKU-10061,Besan 2kg,Staples,KG,24.76,OK,30,OK,38
+62,SKU-10062,Cola Small,Beverages,EA,49.68,OK,20,OK,2
+63,SKU-10063,Toor Dal 1kg,Staples,KG,52.46,OK,50,OK,47
+64,SKU-10064,Face Wash Family Pack,Personal Care,EA,38.03,OK,40,OK,33
+65,SKU-10065,Chicken Nuggets 500g,Frozen,KG,59.57,OK,20,OK,40
+66,SKU-10066,Dishwash Bar 2kg,Home Care,KG,88.49,OK,20,DEFAULTED,13
+67,SKU-10067,Ice Cream Tub 1kg V7,Frozen,KG,249.72,OK,10,OK,47
+68,SKU-10068,Ice Cream Tub 1kg V7,Frozen,KG,75.35,OK,20,OK,43
+69,SKU-10069,Floor Cleaner 500g,Home Care,KG,79.86,OK,30,OK,17
+70,SKU-10070,Wheat Atta 5kg,Staples,KG,63.3,OK,20,DEFAULTED,49
+71,SKU-10071,Instant Coffee 100g,Beverages,EA,17.41,OK,40,OK,32
+72,SKU-10072,Face Wash 100g,Personal Care,EA,65.46,OK,50,OK,2
+73,SKU-10073,Fresh Cream Large V5,Dairy,EA,69.56,OK,40,OK,52
+74,SKU-10074,Basmati Rice 5kg,Staples,KG,374.01,OK,40,OK,31
+75,SKU-10075,Curd 100g,Dairy,EA,58.29,OK,40,OK,5
+76,SKU-10076,Shampoo Small,Personal Care,EA,82.36,OK,20,OK,41
+77,SKU-10077,Bath Soap 100g,Personal Care,EA,65.09,OK,20,DEFAULTED,46
+78,SKU-10078,Besan 2kg V9,Staples,KG,29.43,OK,10,OK,14
+79,SKU-10079,Potato Chips Pack of 4,Snacks,EA,148.41,OK,25,OK,2
+80,SKU-10080,Tomato 2kg V6,Fresh Produce,KG,112.88,OK,15,OK,38
+81,SKU-10081,Frozen Peas Family Pack,Frozen,EA,,MISSING,20,OK,3
+82,SKU-10082,Body Lotion 100g,Personal Care,EA,35.28,OK,40,OK,9
+83,SKU-10083,Bath Soap 200g,Personal Care,EA,178.03,OK,30,OK,43
+84,SKU-10084,Toilet Cleaner 200g,Home Care,EA,25.0,OK,20,OK,9
+85,SKU-10085,Ghee 1kg,Dairy,KG,100.56,OK,40,OK,7
+86,SKU-10086,Face Wash Small,Personal Care,EA,308.99,OK,50,OK,9
+87,SKU-10087,Nachos 100g,Snacks,EA,33.34,OK,30,OK,35
+88,SKU-10088,Namkeen Mix Large,Snacks,EA,44.86,OK,30,OK,48
+89,SKU-10089,Frozen Corn 500g,Frozen,KG,71.5,OK,10,OK,53
+90,SKU-10090,Ghee 500g,Dairy,KG,46.88,OK,40,OK,36
+91,SKU-10091,Chicken Nuggets 5kg,Frozen,KG,22.52,OK,25,OK,46
+92,SKU-10092,Mango Drink 200ml,Beverages,LTR,69.96,OK,15,OK,34
+93,SKU-10093,Body Lotion Pack of 4,Personal Care,EA,31.7,OK,40,OK,16
+94,SKU-10094,Toned Milk 2L,Dairy,LTR,92.9,OK,30,OK,14
+95,SKU-10095,Floor Cleaner Small,Home Care,EA,35.04,OK,40,OK,21
+96,SKU-10096,Frozen Peas 2kg,Frozen,KG,197.35,OK,50,OK,16
+97,SKU-10097,Potato 2kg,Fresh Produce,KG,38.54,OK,20,OK,31
+98,SKU-10098,Nachos Pack of 4,Snacks,EA,53.23,OK,15,OK,12
+99,SKU-10099,Namkeen Mix Large V6,Snacks,EA,117.86,OK,40,OK,4
+100,SKU-10100,Namkeen Mix 100g,Snacks,EA,28.17,OK,50,OK,43
+101,SKU-10101,Potato 2kg V7,Fresh Produce,KG,78.2,OK,15,OK,17
+102,SKU-10102,Toilet Cleaner 100g,Home Care,EA,166.5,OK,40,OK,30
+103,SKU-10103,Dishwash Bar 200g,Home Care,EA,21.64,OK,40,OK,3
+104,SKU-10104,Lassi 500ml,Dairy,LTR,75.89,OK,40,OK,15
+105,SKU-10105,Onion 500g V8,Fresh Produce,KG,,MISSING,15,OK,21
+106,SKU-10106,Toor Dal 1kg V5,Staples,KG,115.27,OK,40,OK,44
+107,SKU-10107,Nachos Pack of 4 V2,Snacks,EA,28.05,OK,25,OK,46
+108,SKU-10108,Garbage Bags Pack of 4 V5,Home Care,EA,26.46,OK,30,OK,22
+109,SKU-10109,Ghee 200ml,Dairy,LTR,96.1,OK,30,OK,52
+110,SKU-10110,Dishwash Bar 500g,Home Care,KG,82.1,OK,20,OK,25
+111,SKU-10111,Cheese Slices Family Pack,Dairy,EA,79.47,OK,25,DEFAULTED,25
+112,SKU-10112,Body Lotion Pack of 4 V3,Personal Care,EA,84.99,OK,25,OK,46
+113,SKU-10113,Detergent Powder 1kg,Home Care,KG,41.43,OK,50,OK,37
+114,SKU-10114,Detergent Powder 2kg,Home Care,KG,78.46,OK,20,OK,38
+115,SKU-10115,Hair Oil Small,Personal Care,EA,81.87,OK,25,OK,37
+116,SKU-10116,Potato Chips Small V6,Snacks,EA,40.45,OK,50,OK,8
+117,SKU-10117,Green Tea 100g,Beverages,EA,246.17,OK,50,OK,27
+118,SKU-10118,Cream Biscuits Large,Snacks,EA,92.91,OK,25,OK,8
+119,SKU-10119,Cookies 200g,Snacks,EA,28.96,OK,25,OK,19
+120,SKU-10120,Chicken Nuggets 100g V9,Frozen,EA,105.59,OK,10,OK,14
+121,SKU-10121,Salt 1kg,Staples,KG,33.71,OK,20,DEFAULTED,1
+122,SKU-10122,Cream Biscuits Large V8,Snacks,EA,115.7,OK,10,OK,28
+123,SKU-10123,Salt 2kg,Staples,KG,150.06,OK,10,OK,19
+124,SKU-10124,Body Lotion Pack of 4 V2,Personal Care,EA,37.54,OK,25,OK,24
+125,SKU-10125,Nachos Small,Snacks,EA,130.89,OK,15,OK,16
+126,SKU-10126,Face Wash Pack of 4,Personal Care,EA,89.03,OK,40,OK,14
+127,SKU-10127,Garbage Bags 5kg,Home Care,KG,118.56,OK,30,OK,25
+128,SKU-10128,Salt 500g,Staples,KG,251.58,OK,25,OK,7
+129,SKU-10129,Instant Coffee 1L,Beverages,LTR,56.16,OK,50,OK,5
+130,SKU-10130,Chicken Nuggets 5kg V8,Frozen,KG,39.35,OK,30,OK,48
+131,SKU-10131,Hair Oil 100g,Personal Care,EA,35.78,OK,50,OK,38
+132,SKU-10132,Fresh Cream 100g,Dairy,EA,37.67,OK,50,OK,37
+133,SKU-10133,Wheat Atta 1kg V5,Staples,KG,63.18,OK,50,OK,52
+134,SKU-10134,Ghee 100g V6,Dairy,EA,84.67,OK,50,OK,40
+135,SKU-10135,Frozen Parathas 200g,Frozen,EA,80.94,OK,40,OK,9
+136,SKU-10136,Hair Oil Family Pack,Personal Care,EA,118.99,OK,25,OK,19
+137,SKU-10137,Detergent Powder 200g,Home Care,EA,67.3,OK,25,OK,10
+138,SKU-10138,Toothpaste Large,Personal Care,EA,184.47,OK,20,DEFAULTED,9
+139,SKU-10139,Onion 1kg,Fresh Produce,KG,55.41,OK,20,OK,4
+140,SKU-10140,Sugar 500g,Staples,KG,447.7,OK,40,OK,24
+141,SKU-10141,Moong Dal 5kg,Staples,KG,,MISSING,25,OK,52
+142,SKU-10142,Mango Drink Small,Beverages,EA,36.6,OK,50,OK,47
+143,SKU-10143,Mango Drink 200ml V4,Beverages,LTR,31.51,OK,20,DEFAULTED,47
+144,SKU-10144,Wheat Atta 5kg V7,Staples,KG,93.48,OK,40,OK,5
+145,SKU-10145,Cheese Slices Small,Dairy,EA,57.03,OK,10,OK,42
+146,SKU-10146,Nachos 100g V3,Snacks,EA,109.93,OK,40,OK,4
+147,SKU-10147,Mango Drink Pack of 4,Beverages,EA,92.88,OK,30,OK,4
+148,SKU-10148,Chicken Nuggets 500g V4,Frozen,KG,63.37,OK,25,OK,41
+149,SKU-10149,Namkeen Mix Pack of 4,Snacks,EA,36.86,OK,20,DEFAULTED,7
+150,SKU-10150,Cola 2L,Beverages,LTR,23.09,OK,10,OK,21
+151,SKU-10151,Lassi 2kg,Dairy,KG,48.79,OK,30,OK,44
+152,SKU-10152,Cola Large,Beverages,EA,121.45,OK,10,OK,53
+153,SKU-10153,Cream Biscuits Large V8,Snacks,EA,77.47,OK,50,OK,3
+154,SKU-10154,Wheat Atta 500g,Staples,KG,27.88,OK,20,OK,6
+155,SKU-10155,Garbage Bags Family Pack,Home Care,EA,75.28,OK,50,OK,27
+156,SKU-10156,Namkeen Mix Pack of 4 V8,Snacks,EA,,MISSING,10,OK,14
+157,SKU-10157,Cream Biscuits Family Pack,Snacks,EA,35.92,OK,20,OK,31
+158,SKU-10158,Apple 500g V4,Fresh Produce,KG,74.26,OK,50,OK,8
+159,SKU-10159,Floor Cleaner 2kg,Home Care,KG,69.46,OK,20,DEFAULTED,15
+160,SKU-10160,Tomato 5kg,Fresh Produce,KG,29.96,OK,30,DEFAULTED,25
+161,SKU-10161,Shampoo Large V4,Personal Care,EA,85.67,OK,20,DEFAULTED,51
+162,SKU-10162,Frozen Corn 1kg V3,Frozen,KG,98.75,OK,50,OK,6
+163,SKU-10163,Frozen Peas 2kg V3,Frozen,KG,142.33,OK,25,OK,23
+164,SKU-10164,Lassi 2L,Dairy,LTR,139.44,OK,15,OK,46
+165,SKU-10165,Butter 200g,Dairy,EA,25.42,OK,50,OK,20
+166,SKU-10166,Cream Biscuits 200g,Snacks,EA,34.59,OK,10,OK,14
+167,SKU-10167,Hair Oil 100g V7,Personal Care,EA,95.63,OK,15,OK,15
+168,SKU-10168,Ice Cream Tub 1kg V5,Frozen,KG,95.55,OK,15,OK,6
+169,SKU-10169,Potato 5kg,Fresh Produce,KG,95.63,OK,15,OK,53
+170,SKU-10170,Orange Juice Small,Beverages,EA,989.22,OK,20,OK,5
+171,SKU-10171,Frozen Parathas Large,Frozen,EA,99.45,OK,30,OK,40
+172,SKU-10172,Green Tea 200g,Beverages,EA,147.66,OK,20,OK,9
+173,SKU-10173,Cream Biscuits Small,Snacks,EA,130.03,OK,20,OK,23
+174,SKU-10174,Nachos Pack of 4 V7,Snacks,EA,105.21,OK,25,OK,13
+175,SKU-10175,Frozen Corn 5kg,Frozen,KG,53.48,OK,20,OK,18
+176,SKU-10176,Bath Soap Large,Personal Care,EA,113.44,OK,25,OK,46
+177,SKU-10177,Cola Pack of 4,Beverages,EA,38.82,OK,20,DEFAULTED,50
+178,SKU-10178,Onion 2kg,Fresh Produce,KG,56.5,OK,10,OK,35
+179,SKU-10179,Tomato 5kg V9,Fresh Produce,KG,47.48,OK,10,OK,16
+180,SKU-10180,Hair Oil Large V5,Personal Care,EA,70.62,OK,30,OK,17
+181,SKU-10181,Cream Biscuits 100g,Snacks,EA,337.06,OK,20,DEFAULTED,14
+182,SKU-10182,Instant Coffee 500ml,Beverages,LTR,18.05,OK,50,OK,40
+183,SKU-10183,Green Tea 200g V3,Beverages,EA,107.81,OK,30,OK,26
+184,SKU-10184,Chicken Nuggets Small,Frozen,EA,21.57,OK,20,OK,52
+185,SKU-10185,Chicken Nuggets 5kg V9,Frozen,KG,47.93,OK,10,OK,29
+186,SKU-10186,Tomato 500g,Fresh Produce,KG,142.92,OK,40,OK,19
+187,SKU-10187,Tomato 5kg V3,Fresh Produce,KG,69.76,OK,15,OK,50
+188,SKU-10188,Poha 1kg,Staples,KG,31.36,OK,25,OK,21
+189,SKU-10189,Butter 2kg,Dairy,KG,40.42,OK,50,OK,34
+190,SKU-10190,Tomato 1kg,Fresh Produce,KG,107.31,OK,40,OK,44
+191,SKU-10191,Cookies 200g V8,Snacks,EA,39.99,OK,30,OK,38
+192,SKU-10192,Hair Oil Family Pack V7,Personal Care,EA,77.6,OK,50,OK,53
+193,SKU-10193,Floor Cleaner 500g V9,Home Care,KG,68.85,OK,30,OK,29
+194,SKU-10194,Roasted Peanuts Family Pack,Snacks,EA,42.26,OK,40,OK,28
+195,SKU-10195,Butter Large,Dairy,EA,299.09,OK,25,OK,15
+196,SKU-10196,Orange Juice 100g,Beverages,EA,103.93,OK,20,OK,3
+197,SKU-10197,Garbage Bags 2kg,Home Care,KG,16.16,OK,25,OK,7
+198,SKU-10198,Bath Soap Small,Personal Care,EA,75.98,OK,25,OK,27
+199,SKU-10199,Floor Cleaner 200g,Home Care,EA,41.96,OK,25,OK,48
+200,SKU-10200,Chicken Nuggets 5kg V8,Frozen,KG,121.11,OK,40,OK,14
+201,SKU-10201,Butter Small,Dairy,EA,38.29,OK,20,OK,25
+202,SKU-10202,Body Lotion 100g V7,Personal Care,EA,61.54,OK,20,DEFAULTED,28
+203,SKU-10203,Namkeen Mix 200g,Snacks,EA,94.96,OK,10,OK,42
+204,SKU-10204,Basmati Rice 500g,Staples,KG,122.25,OK,40,OK,46
+205,SKU-10205,Toor Dal 5kg V3,Staples,KG,28.78,OK,15,OK,39
+206,SKU-10206,Floor Cleaner 1kg,Home Care,KG,52.77,OK,20,DEFAULTED,53
+207,SKU-10207,Toor Dal 500g,Staples,KG,47.82,OK,10,OK,23
+208,SKU-10208,Basmati Rice 2kg,Staples,KG,42.21,OK,40,OK,28
+209,SKU-10209,Green Tea Family Pack,Beverages,EA,229.48,OK,25,OK,29
+210,SKU-10210,Body Lotion Family Pack,Personal Care,EA,88.54,OK,20,DEFAULTED,24
+211,SKU-10211,Potato 5kg V7,Fresh Produce,KG,27.59,OK,10,OK,28
+212,SKU-10212,Bath Soap 200g V5,Personal Care,EA,126.79,OK,40,OK,16
+213,SKU-10213,Frozen Corn 100g,Frozen,EA,294.57,OK,20,OK,24
+214,SKU-10214,Cookies Pack of 4 V5,Snacks,EA,137.38,OK,20,DEFAULTED,46
+215,SKU-10215,Tomato 500g V9,Fresh Produce,KG,23.02,OK,30,DEFAULTED,53
+216,SKU-10216,Body Lotion 200g,Personal Care,EA,47.51,OK,20,OK,49
+217,SKU-10217,Onion 1kg V2,Fresh Produce,KG,161.88,OK,50,OK,10
+218,SKU-10218,Frozen Parathas 100g,Frozen,EA,40.64,OK,15,DEFAULTED,7
+219,SKU-10219,Frozen Corn Pack of 4,Frozen,EA,90.98,OK,30,OK,53
+220,SKU-10220,Frozen Corn 1kg V4,Frozen,KG,114.69,OK,20,OK,9
+221,SKU-10221,Shampoo Small V8,Personal Care,EA,34.85,OK,30,OK,11
+222,SKU-10222,Body Lotion Small,Personal Care,EA,63.96,OK,40,OK,24
+223,SKU-10223,Chicken Nuggets 500g V3,Frozen,KG,6.9,OK,15,OK,31
+224,SKU-10224,Cheese Slices Small V2,Dairy,EA,32.55,OK,50,OK,48
+225,SKU-10225,Hair Oil Family Pack V8,Personal Care,EA,,MISSING,50,OK,28
+226,SKU-10226,Green Chilli 2kg,Fresh Produce,KG,27.84,OK,30,DEFAULTED,14
+227,SKU-10227,Instant Coffee 200ml V8,Beverages,LTR,,MISSING,20,DEFAULTED,44
+228,SKU-10228,Garbage Bags 200g,Home Care,EA,24.51,OK,30,OK,19
+229,SKU-10229,Poha 5kg,Staples,KG,49.01,OK,50,OK,15
+230,SKU-10230,Ghee 2L,Dairy,LTR,73.08,OK,50,OK,24
+231,SKU-10231,Sugar 2kg,Staples,KG,182.89,OK,30,OK,21
+232,SKU-10232,Toor Dal 500g V3,Staples,KG,24.41,OK,10,OK,10
+233,SKU-10233,Instant Coffee 1L V2,Beverages,LTR,150.54,OK,25,OK,36
+234,SKU-10234,Frozen Parathas 500g,Frozen,KG,67.17,OK,30,OK,7
+235,SKU-10235,Sugar 500g V6,Staples,KG,33.55,OK,50,OK,48
+236,SKU-10236,Toothpaste 200g,Personal Care,EA,92.16,OK,20,DEFAULTED,19
+237,SKU-10237,Frozen Parathas Small V7,Frozen,EA,76.66,OK,15,OK,24
+238,SKU-10238,Fresh Cream 200g,Dairy,EA,43.81,OK,40,OK,43
+239,SKU-10239,Cookies 100g,Snacks,EA,70.03,OK,20,OK,27
+240,SKU-10240,Dishwash Bar 500g V7,Home Care,KG,50.92,OK,25,OK,15
+241,SKU-10241,Tomato 5kg V3,Fresh Produce,KG,72.2,OK,10,OK,32
+242,SKU-10242,Lassi 100g,Dairy,EA,106.01,OK,50,OK,1
+243,SKU-10243,Hair Oil 100G V3,Personal Care,EA,202.39,OK,30,OK,42
+244,SKU-10244,Green Tea Pack of 4,Beverages,EA,28.04,OK,25,OK,30
+245,SKU-10245,Ghee 200ml V6,Dairy,LTR,296.82,OK,25,OK,44
+246,SKU-10246,Cookies Large,Snacks,EA,17.01,OK,15,OK,18
+247,SKU-10247,Packaged Water 200g,Beverages,EA,59.96,OK,40,OK,16
+248,SKU-10248,Ice Cream Tub Pack of 4 V4,Frozen,EA,100.67,OK,15,OK,40
+249,SKU-10249,Frozen Parathas Pack of 4,Frozen,EA,81.18,OK,50,OK,32
+250,SKU-10250,Cola 200g,Beverages,EA,43.13,OK,50,OK,34
+251,SKU-10251,Frozen Corn Pack of 4 V4,Frozen,EA,57.65,OK,50,OK,39
+252,SKU-10252,Frozen Parathas 500g V8,Frozen,KG,47.22,OK,20,OK,6
+253,SKU-10253,Onion 2kg V8,Fresh Produce,KG,44.14,OK,20,OK,4
+254,SKU-10254,Frozen Peas 1kg,Frozen,KG,120.87,OK,25,OK,52
+255,SKU-10255,Tomato 5kg V6,Fresh Produce,KG,85.62,OK,40,OK,17
+256,SKU-10256,Cola 2L V7,Beverages,LTR,41.06,OK,25,OK,39
+257,SKU-10257,Frozen Peas Large,Frozen,EA,125.18,OK,50,OK,35
+258,SKU-10258,Instant Coffee Pack of 4,Beverages,EA,82.69,OK,40,OK,16
+259,SKU-10259,Butter 500g V4,Dairy,KG,117.8,OK,10,OK,29
+260,SKU-10260,Salt 2kg V6,Staples,KG,103.62,OK,30,OK,27
+261,SKU-10261,Bath Soap 100g V6,Personal Care,EA,37.33,OK,25,OK,19
+262,SKU-10262,Banana 500g,Fresh Produce,KG,45.05,OK,10,OK,46
+263,SKU-10263,Toothpaste Pack of 4 V8,Personal Care,EA,112.52,OK,40,OK,49
+264,SKU-10264,Nachos Small V5,Snacks,EA,102.23,OK,20,DEFAULTED,44
+265,SKU-10265,Basmati Rice 500g V9,Staples,KG,65.72,OK,50,OK,5
+266,SKU-10266,Packaged Water 2L,Beverages,LTR,72.39,OK,40,OK,14
+267,SKU-10267,Green Chilli 500g,Fresh Produce,KG,163.1,OK,15,OK,50
+268,SKU-10268,Face Wash Large,Personal Care,EA,44.08,OK,15,OK,30
+269,SKU-10269,Nachos Large,Snacks,EA,97.8,OK,10,OK,26
+270,SKU-10270,Instant Coffee Small,Beverages,EA,57.89,OK,40,OK,10
+271,SKU-10271,Cola 1L,Beverages,LTR,57.26,OK,25,OK,10
+272,SKU-10272,Moong Dal 1kg,Staples,KG,143.9,OK,20,OK,43
+273,SKU-10273,Potato 2kg V8,Fresh Produce,KG,118.84,OK,40,OK,17
+274,SKU-10274,Toothpaste Family Pack V7,Personal Care,EA,117.86,OK,20,OK,21
+275,SKU-10275,Toor Dal 5kg V3,Staples,KG,166.31,OK,15,OK,18
+276,SKU-10276,Sugar 1kg,Staples,KG,67.67,OK,50,OK,43
+277,SKU-10277,Toilet Cleaner 2kg,Home Care,KG,107.49,OK,40,OK,9
+278,SKU-10278,Hair Oil 100g V5,Personal Care,EA,53.67,OK,50,OK,53
+279,SKU-10279,Green Tea Family Pack V2,Beverages,EA,,MISSING,50,OK,30
+280,SKU-10280,Ghee Small,Dairy,EA,60.88,OK,10,OK,26
+281,SKU-10281,Frozen Corn 100g V6,Frozen,EA,71.37,OK,40,OK,11
+282,SKU-10282,Tomato 5Kg V5,Fresh Produce,KG,101.15,OK,25,OK,31
+283,SKU-10283,Paneer 500ml,Dairy,LTR,37.61,OK,50,OK,50
+284,SKU-10284,Green Tea 2L,Beverages,LTR,288.49,OK,25,OK,18
+285,SKU-10285,Namkeen Mix Family Pack,Snacks,EA,32.98,OK,40,OK,13
+286,SKU-10286,Paneer Large,Dairy,EA,28.5,OK,15,OK,41
+287,SKU-10287,Hair Oil Small V2,Personal Care,EA,150.01,OK,40,OK,52
+288,SKU-10288,Detergent Powder Large V4,Home Care,EA,116.07,OK,50,OK,19
+289,SKU-10289,Onion 5kg,Fresh Produce,KG,103.22,OK,15,OK,9
+290,SKU-10290,Toilet Cleaner 2kg V4,Home Care,KG,103.53,OK,10,OK,31
+291,SKU-10291,Floor Cleaner 200g V3,Home Care,EA,66.12,OK,40,OK,14
+292,SKU-10292,Detergent Powder 100g V3,Home Care,EA,35.58,OK,50,OK,9
+293,SKU-10293,Frozen Corn 2kg,Frozen,KG,70.32,OK,50,OK,15
+294,SKU-10294,Basmati Rice 2kg V8,Staples,KG,41.51,OK,20,DEFAULTED,19
+295,SKU-10295,Potato Chips 200g,Snacks,EA,131.97,OK,50,OK,46
+296,SKU-10296,Toilet Cleaner 500g,Home Care,KG,60.16,OK,20,OK,3
+297,SKU-10297,Floor Cleaner 5kg V8,Home Care,KG,37.42,OK,25,OK,5
+298,SKU-10298,Onion 500g V6,Fresh Produce,KG,53.25,OK,30,DEFAULTED,21
+299,SKU-10299,Bath Soap Pack of 4,Personal Care,EA,89.04,OK,30,OK,31
+300,SKU-10300,Nachos Large V9,Snacks,EA,44.94,OK,20,DEFAULTED,22
+301,SKU-10301,Ghee 5kg,Dairy,KG,37.5,OK,10,OK,7
+302,SKU-10302,Floor Cleaner 100g V5,Home Care,EA,79.09,OK,20,OK,28
+303,SKU-10303,Ice Cream Tub Large,Frozen,EA,79.16,OK,15,OK,17
+304,SKU-10304,Packaged Water Small,Beverages,EA,46.77,OK,30,OK,24
+305,SKU-10305,Poha 5kg V7,Staples,KG,47.96,OK,25,OK,5
+306,SKU-10306,Butter 1L,Dairy,LTR,78.45,OK,50,OK,47
+307,SKU-10307,Toothpaste 200G V3,Personal Care,EA,24.2,OK,30,OK,18
+308,SKU-10308,Instant Coffee 200ml V6,Beverages,LTR,24.9,OK,20,DEFAULTED,43
+309,SKU-10309,Bath Soap Pack of 4 V6,Personal Care,EA,40.33,OK,30,OK,24
+310,SKU-10310,Onion 1kg V6,Fresh Produce,KG,57.43,OK,30,OK,8
+311,SKU-10311,Body Lotion Large,Personal Care,EA,82.9,OK,40,OK,33
+312,SKU-10312,Chicken Nuggets Small V4,Frozen,EA,187.31,OK,40,OK,41
+313,SKU-10313,Cookies 200g V4,Snacks,EA,121.55,OK,50,OK,38
+314,SKU-10314,Green Tea 2L V8,Beverages,LTR,59.62,OK,20,DEFAULTED,11
+315,SKU-10315,Face Wash Small V5,Personal Care,EA,65.8,OK,25,OK,25
+316,SKU-10316,Potato 1kg,Fresh Produce,KG,33.06,OK,10,OK,1
+317,SKU-10317,Packaged Water Family Pack,Beverages,EA,65.83,OK,25,OK,34
+318,SKU-10318,Paneer Family Pack,Dairy,EA,54.49,OK,40,OK,1
+319,SKU-10319,Cheese Slices 2L,Dairy,LTR,83.59,OK,15,OK,41
+320,SKU-10320,Onion 500g V4,Fresh Produce,KG,37.37,OK,40,OK,22
+321,SKU-10321,Potato Chips Large V7,Snacks,EA,95.92,OK,20,DEFAULTED,2
+322,SKU-10322,Chicken Nuggets 100g V8,Frozen,EA,194.98,OK,20,OK,40
+323,SKU-10323,Green Chilli 1Kg V3,Fresh Produce,KG,61.8,OK,25,OK,27
+324,SKU-10324,Roasted Peanuts 200g,Snacks,EA,88.34,OK,20,DEFAULTED,20
+325,SKU-10325,Orange Juice 1L,Beverages,LTR,108.1,OK,15,OK,1
+326,SKU-10326,Packaged Water 200g V4,Beverages,EA,50.36,OK,50,OK,11
+327,SKU-10327,Frozen Parathas Family Pack V4,Frozen,EA,78.01,OK,40,OK,29
+328,SKU-10328,Sugar 5kg,Staples,KG,67.28,OK,40,OK,5
+329,SKU-10329,Potato 1kg V6,Fresh Produce,KG,71.41,OK,20,OK,4
+330,SKU-10330,Detergent Powder 200g V5,Home Care,EA,38.82,OK,20,DEFAULTED,44
+331,SKU-10331,Toilet Cleaner 500g V4,Home Care,KG,67.84,OK,25,OK,49
+332,SKU-10332,Toilet Cleaner 500g V6,Home Care,KG,94.5,OK,20,DEFAULTED,28
+333,SKU-10333,Mango Drink Large,Beverages,EA,184.16,OK,20,OK,10
+334,SKU-10334,Lassi 500g,Dairy,KG,130.52,OK,50,OK,51
+335,SKU-10335,Cream Biscuits 100g V2,Snacks,EA,301.04,OK,50,OK,42
+336,SKU-10336,Moong Dal 500g,Staples,KG,38.97,OK,10,OK,2
+337,SKU-10337,Basmati Rice 2kg V5,Staples,KG,122.81,OK,20,OK,27
+338,SKU-10338,Wheat Atta 1kg V7,Staples,KG,75.82,OK,10,OK,29
+339,SKU-10339,Instant Coffee 200ml V3,Beverages,LTR,308.85,OK,40,OK,35
+340,SKU-10340,Toor Dal 500g V9,Staples,KG,37.87,OK,25,OK,41
+341,SKU-10341,Green Tea Family Pack V9,Beverages,EA,37.05,OK,15,OK,18
+342,SKU-10342,Wheat Atta 2kg,Staples,KG,43.83,OK,25,OK,23
+343,SKU-10343,Frozen Parathas Small V8,Frozen,EA,15.08,OK,15,DEFAULTED,37
+344,SKU-10344,Apple 500g V9,Fresh Produce,KG,46.15,OK,30,DEFAULTED,8
+345,SKU-10345,Cola 500ml,Beverages,LTR,39.2,OK,50,OK,43
+346,SKU-10346,Body Lotion Large V3,Personal Care,EA,74.09,OK,20,DEFAULTED,39
+347,SKU-10347,Floor Cleaner Pack of 4,Home Care,EA,84.71,OK,25,OK,22
+348,SKU-10348,Packaged Water 2L V7,Beverages,LTR,,MISSING,25,OK,31
+349,SKU-10349,Frozen Peas Small,Frozen,EA,129.71,OK,25,OK,20
+350,SKU-10350,Ice Cream Tub 1kg V8,Frozen,KG,44.53,OK,15,DEFAULTED,17
+351,SKU-10351,Fresh Cream 200g V7,Dairy,EA,35.56,OK,10,OK,18
+352,SKU-10352,Besan 500g,Staples,KG,94.1,OK,30,OK,14
+353,SKU-10353,Banana 2kg,Fresh Produce,KG,26.47,OK,30,OK,6
+354,SKU-10354,Body Lotion Family Pack V4,Personal Care,EA,240.33,OK,20,OK,16
+355,SKU-10355,Face Wash Large V6,Personal Care,EA,152.26,OK,15,OK,4
+356,SKU-10356,Hair Oil Small V2,Personal Care,EA,48.02,OK,15,OK,35
+357,SKU-10357,Potato 2kg V2,Fresh Produce,KG,20.1,OK,50,OK,45
+358,SKU-10358,Nachos 200g,Snacks,EA,172.04,OK,30,OK,44
+359,SKU-10359,Ghee 2L V6,Dairy,LTR,61.55,OK,30,OK,29
+360,SKU-10360,Nachos 200g V4,Snacks,EA,158.61,OK,40,OK,4
+361,SKU-10361,Shampoo Pack of 4,Personal Care,EA,21.84,OK,20,DEFAULTED,35
+362,SKU-10362,Orange Juice 200g,Beverages,EA,43.84,OK,20,OK,3
+363,SKU-10363,Frozen Parathas 1kg V3,Frozen,KG,66.93,OK,25,OK,36
+364,SKU-10364,Namkeen Mix 200g V9,Snacks,EA,68.92,OK,20,DEFAULTED,14
+365,SKU-10365,Besan 500G V9,Staples,KG,48.66,OK,30,OK,10
+366,SKU-10366,Banana 5kg,Fresh Produce,KG,,MISSING,30,OK,38
+367,SKU-10367,Floor Cleaner 5kg V2,Home Care,KG,31.58,OK,15,OK,24
+368,SKU-10368,Butter 2kg V8,Dairy,KG,60.36,OK,15,OK,10
+369,SKU-10369,Butter Family Pack,Dairy,EA,72.54,OK,10,OK,19
+370,SKU-10370,Toned Milk 2kg,Dairy,KG,95.59,OK,15,OK,1
+371,SKU-10371,Toor Dal 5Kg V2,Staples,KG,109.74,OK,10,OK,39
+372,SKU-10372,Apple 500g V3,Fresh Produce,KG,30.35,OK,40,OK,32
+373,SKU-10373,Cola Pack of 4 V4,Beverages,EA,22.79,OK,30,OK,7
+374,SKU-10374,Paneer 2L,Dairy,LTR,,MISSING,20,OK,33
+375,SKU-10375,Ice Cream Tub 1kg V4,Frozen,KG,84.15,OK,30,OK,21
+376,SKU-10376,Salt 5kg,Staples,KG,39.49,OK,40,OK,51
+377,SKU-10377,Potato Chips Small V3,Snacks,EA,197.51,OK,20,DEFAULTED,28
+378,SKU-10378,Dishwash Bar 5kg V6,Home Care,KG,72.31,OK,10,OK,6
+379,SKU-10379,Onion 1kg V9,Fresh Produce,KG,152.25,OK,25,OK,5
+380,SKU-10380,Namkeen Mix Pack of 4 V9,Snacks,EA,69.91,OK,25,OK,36
+381,SKU-10381,Cookies Small,Snacks,EA,282.17,OK,50,OK,1
+382,SKU-10382,Floor Cleaner 100g V4,Home Care,EA,227.86,OK,15,OK,10
+383,SKU-10383,Tomato 500g V8,Fresh Produce,KG,56.02,OK,10,OK,51
+384,SKU-10384,Frozen Peas Family Pack V2,Frozen,EA,131.64,OK,25,OK,8
+385,SKU-10385,Cookies Large V5,Snacks,EA,104.77,OK,25,OK,35
+386,SKU-10386,Cola Large V9,Beverages,EA,173.82,OK,50,OK,4
+387,SKU-10387,Body Lotion Pack of 4 V7,Personal Care,EA,33.94,OK,15,OK,36
+388,SKU-10388,Toor Dal 2kg V5,Staples,KG,107.8,OK,20,OK,24
+389,SKU-10389,Frozen Peas 500g,Frozen,KG,139.9,OK,20,OK,48
+390,SKU-10390,Besan 500g V3,Staples,KG,19.47,OK,50,OK,3
+391,SKU-10391,Cookies Family Pack V4,Snacks,EA,29.13,OK,30,OK,20
+392,SKU-10392,Garbage Bags 2kg V7,Home Care,KG,16.0,OK,20,OK,16
+393,SKU-10393,Cookies Large V2,Snacks,EA,55.22,OK,40,OK,43
+394,SKU-10394,Cola 200ml V2,Beverages,LTR,110.2,OK,20,OK,17
+395,SKU-10395,Instant Coffee 100g V4,Beverages,EA,190.88,OK,40,OK,7
+396,SKU-10396,Toilet Cleaner 2kg V4,Home Care,KG,70.24,OK,30,OK,47
+397,SKU-10397,Basmati Rice 5kg V5,Staples,KG,208.52,OK,10,OK,35
+398,SKU-10398,Apple 5kg,Fresh Produce,KG,25.38,OK,25,OK,5
+399,SKU-10399,Floor Cleaner 500g V6,Home Care,KG,20.24,OK,20,OK,41
+400,SKU-10400,Orange Juice Family Pack,Beverages,EA,64.14,OK,20,DEFAULTED,52
+401,SKU-10401,Frozen Peas Family Pack V6,Frozen,EA,87.26,OK,10,OK,26
+402,SKU-10402,Hair Oil 100G V9,Personal Care,EA,65.18,OK,40,OK,19
+403,SKU-10403,Shampoo Family Pack,Personal Care,EA,15.69,OK,30,OK,24
+404,SKU-10404,Chicken Nuggets 500G V7,Frozen,KG,62.65,OK,15,OK,17
+405,SKU-10405,Detergent Powder Large V7,Home Care,EA,26.76,OK,30,OK,25
+406,SKU-10406,Green Tea 200g V6,Beverages,EA,106.57,OK,20,OK,53
+407,SKU-10407,Tomato 1kg V3,Fresh Produce,KG,86.2,OK,10,OK,42
+408,SKU-10408,Tomato 2kg V4,Fresh Produce,KG,34.54,OK,50,OK,32
+409,SKU-10409,Green Tea 500ml V5,Beverages,LTR,,MISSING,20,DEFAULTED,35
+410,SKU-10410,Basmati Rice 5kg V3,Staples,KG,31.77,OK,15,OK,1
+411,SKU-10411,Mango Drink Pack of 4 V4,Beverages,EA,63.82,OK,10,OK,29
+412,SKU-10412,Moong Dal 1kg V6,Staples,KG,130.14,OK,30,OK,45
+413,SKU-10413,Orange Juice Pack of 4,Beverages,EA,33.45,OK,10,OK,25
+414,SKU-10414,Green Tea 200g V6,Beverages,EA,94.9,OK,50,OK,1
+415,SKU-10415,Apple 5kg V6,Fresh Produce,KG,46.01,OK,25,OK,37
+416,SKU-10416,Besan 500g V3,Staples,KG,38.28,OK,50,OK,8
+417,SKU-10417,Ice Cream Tub Family Pack,Frozen,EA,61.87,OK,40,OK,29
+418,SKU-10418,Frozen Corn 2kg V4,Frozen,KG,32.31,OK,15,DEFAULTED,13
+419,SKU-10419,Fresh Cream 200ml,Dairy,LTR,45.26,OK,30,OK,46
+420,SKU-10420,Potato 2kg V9,Fresh Produce,KG,28.83,OK,10,OK,44
+421,SKU-10421,Frozen Parathas 5Kg,Frozen,KG,263.83,OK,40,OK,1
+422,SKU-10422,Frozen Peas 5kg V9,Frozen,KG,68.35,OK,20,OK,40
+423,SKU-10423,Detergent Powder 100g V2,Home Care,EA,40.86,OK,20,DEFAULTED,12
+424,SKU-10424,Toilet Cleaner 2kg V2,Home Care,KG,77.46,OK,20,DEFAULTED,51
+425,SKU-10425,Packaged Water 1L,Beverages,LTR,61.64,OK,25,OK,16
+426,SKU-10426,Frozen Corn 500g V9,Frozen,KG,57.13,OK,40,OK,28
+427,SKU-10427,Sugar 2kg V2,Staples,KG,102.51,OK,30,OK,17
+428,SKU-10428,Potato 2kg V3,Fresh Produce,KG,113.32,OK,30,OK,41
+429,SKU-10429,Onion 1kg V9,Fresh Produce,KG,46.0,OK,20,OK,11
+430,SKU-10430,Potato 1kg V6,Fresh Produce,KG,44.56,OK,20,OK,20
+431,SKU-10431,Namkeen Mix Pack of 4 V4,Snacks,EA,55.01,OK,10,OK,51
+432,SKU-10432,Cookies Small V2,Snacks,EA,13.31,OK,10,OK,6
+433,SKU-10433,Sugar 500g V8,Staples,KG,23.09,OK,30,OK,16
+434,SKU-10434,Besan 500g V5,Staples,KG,173.61,OK,10,OK,38
+435,SKU-10435,Green Tea 2L V8,Beverages,LTR,210.92,OK,15,OK,52
+436,SKU-10436,Toothpaste Family Pack V7,Personal Care,EA,56.02,OK,50,OK,33
+437,SKU-10437,Roasted Peanuts Family Pack V6,Snacks,EA,99.84,OK,20,OK,22
+438,SKU-10438,Shampoo Large V5,Personal Care,EA,82.92,OK,25,OK,40
+439,SKU-10439,Tomato 5kg V3,Fresh Produce,KG,575.49,OK,10,OK,22
+440,SKU-10440,Curd 200G V9,Dairy,EA,146.01,OK,40,OK,9
+441,SKU-10441,Green Tea Family Pack V9,Beverages,EA,60.97,OK,25,OK,9
+442,SKU-10442,Frozen Peas Pack of 4,Frozen,EA,34.16,OK,15,DEFAULTED,24
+443,SKU-10443,Ice Cream Tub 500g,Frozen,KG,21.66,OK,25,OK,40
+444,SKU-10444,Moong Dal 1kg V6,Staples,KG,76.89,OK,15,OK,30
+445,SKU-10445,Chicken Nuggets Small V2,Frozen,EA,39.27,OK,15,DEFAULTED,44
+446,SKU-10446,Tomato 5kg V5,Fresh Produce,KG,24.64,OK,15,OK,2
+447,SKU-10447,Apple 500g V2,Fresh Produce,KG,42.41,OK,20,OK,39
+448,SKU-10448,Green Tea Family Pack V4,Beverages,EA,31.28,OK,50,OK,2
+449,SKU-10449,Hair Oil Large V6,Personal Care,EA,217.24,OK,15,OK,45
+450,SKU-10450,Potato 1kg V2,Fresh Produce,KG,123.61,OK,30,DEFAULTED,1
+451,SKU-10451,Toilet Cleaner 5kg,Home Care,KG,66.32,OK,40,OK,47
+452,SKU-10452,Face Wash Pack of 4 V4,Personal Care,EA,187.91,OK,30,OK,23
+453,SKU-10453,Toor Dal 500g V3,Staples,KG,70.4,OK,40,OK,53
+454,SKU-10454,Green Chilli 1kg V5,Fresh Produce,KG,36.49,OK,30,DEFAULTED,6
+455,SKU-10455,Shampoo Family Pack V3,Personal Care,EA,193.68,OK,25,OK,50
+456,SKU-10456,Frozen Corn 1kg V7,Frozen,KG,97.25,OK,15,DEFAULTED,12
+457,SKU-10457,Frozen Corn 1Kg V8,Frozen,KG,32.26,OK,30,OK,35
+458,SKU-10458,Besan 5kg,Staples,KG,58.37,OK,20,OK,6
+459,SKU-10459,Paneer Pack of 4,Dairy,EA,36.13,OK,30,OK,42
+460,SKU-10460,Wheat Atta 5Kg V4,Staples,KG,25.33,OK,20,OK,8
+461,SKU-10461,Dishwash Bar Small,Home Care,EA,127.53,OK,20,DEFAULTED,53
+462,SKU-10462,Instant Coffee 200g,Beverages,EA,253.81,OK,40,OK,16
+463,SKU-10463,Frozen Peas 1kg V4,Frozen,KG,25.05,OK,40,OK,7
+464,SKU-10464,Cookies Family Pack V4,Snacks,EA,98.9,OK,15,OK,33
+465,SKU-10465,Bath Soap Large V2,Personal Care,EA,42.29,OK,20,DEFAULTED,2
+466,SKU-10466,Frozen Corn 5Kg V5,Frozen,KG,47.42,OK,25,OK,21
+467,SKU-10467,Salt 5kg V8,Staples,KG,44.05,OK,50,OK,43
+468,SKU-10468,Tomato 5kg V8,Fresh Produce,KG,36.42,OK,40,OK,28
+469,SKU-10469,Toor Dal 1kg V5,Staples,KG,68.99,OK,20,OK,30
+470,SKU-10470,Body Lotion Small V4,Personal Care,EA,37.28,OK,25,OK,42
+471,SKU-10471,Toothpaste Pack of 4 V6,Personal Care,EA,80.59,OK,50,OK,22
+472,SKU-10472,Wheat Atta 500g V3,Staples,KG,64.38,OK,10,OK,7
+473,SKU-10473,Green Tea Small,Beverages,EA,56.42,OK,15,OK,27
+474,SKU-10474,Salt 5kg V7,Staples,KG,35.33,OK,25,OK,51
+475,SKU-10475,Onion 5kg V4,Fresh Produce,KG,44.53,OK,25,OK,2
+476,SKU-10476,Curd 100g V2,Dairy,EA,113.16,OK,20,OK,2
+477,SKU-10477,Floor Cleaner 100g V4,Home Care,EA,94.69,OK,20,OK,48
+478,SKU-10478,Salt 5kg V4,Staples,KG,33.64,OK,20,DEFAULTED,14
+479,SKU-10479,Toothpaste 200g V8,Personal Care,EA,71.49,OK,10,OK,7
+480,SKU-10480,Apple 500g V9,Fresh Produce,KG,112.84,OK,30,OK,51
+481,SKU-10481,Cookies 100g V5,Snacks,EA,20.73,OK,15,OK,12
+482,SKU-10482,Banana 500g V7,Fresh Produce,KG,97.55,OK,40,OK,8
+483,SKU-10483,Potato 1kg V4,Fresh Produce,KG,41.94,OK,30,OK,34
+484,SKU-10484,Garbage Bags Family Pack V3,Home Care,EA,99.43,OK,25,OK,17
+485,SKU-10485,Curd 2L,Dairy,LTR,39.08,OK,10,OK,41
+486,SKU-10486,Fresh Cream 2kg,Dairy,KG,18.85,OK,40,OK,49
+487,SKU-10487,Green Chilli 2kg V3,Fresh Produce,KG,21.34,OK,25,OK,16
+488,SKU-10488,Shampoo 200g,Personal Care,EA,68.97,OK,30,OK,10
+489,SKU-10489,Roasted Peanuts Pack of 4,Snacks,EA,79.98,OK,30,OK,14
+490,SKU-10490,Apple 2kg,Fresh Produce,KG,35.41,OK,10,OK,1
+491,SKU-10491,Toor Dal 2kg V4,Staples,KG,104.27,OK,40,OK,38
+492,SKU-10492,Lassi 500g V7,Dairy,KG,20.84,OK,50,OK,5
+493,SKU-10493,Frozen Parathas Pack of 4 V7,Frozen,EA,63.67,OK,30,OK,20
+494,SKU-10494,Toor Dal 2kg V8,Staples,KG,28.57,OK,25,OK,10
+495,SKU-10495,Onion 5Kg V6,Fresh Produce,KG,42.25,OK,50,OK,40
+496,SKU-10496,Potato Chips Small V3,Snacks,EA,68.94,OK,20,OK,8
+497,SKU-10497,Toothpaste Small,Personal Care,EA,,MISSING,10,OK,5
+498,SKU-10498,Curd Family Pack V9,Dairy,EA,50.95,OK,20,OK,14
+499,SKU-10499,Chicken Nuggets 1kg,Frozen,KG,134.88,OK,15,DEFAULTED,6
+500,SKU-10500,Ghee 1kg V3,Dairy,KG,44.53,OK,40,OK,10
+501,SKU-10501,Namkeen Mix 200g V8,Snacks,EA,119.7,OK,20,DEFAULTED,29
+502,SKU-10502,Cola 1L V5,Beverages,LTR,30.24,OK,25,OK,47
+503,SKU-10503,Toned Milk 2kg V8,Dairy,KG,96.63,OK,15,OK,20
+504,SKU-10504,Lassi 5kg,Dairy,KG,182.93,OK,15,OK,8
+505,SKU-10505,Cookies Large V3,Snacks,EA,11.82,OK,15,OK,13
+506,SKU-10506,Moong Dal 2kg,Staples,KG,38.17,OK,30,OK,49
+507,SKU-10507,Basmati Rice 500g V8,Staples,KG,99.88,OK,25,OK,22
+508,SKU-10508,Basmati Rice 500g V6,Staples,KG,57.85,OK,25,OK,8
+509,SKU-10509,Frozen Parathas 200g V2,Frozen,EA,,MISSING,15,OK,49
+510,SKU-10510,Hair Oil Family Pack V9,Personal Care,EA,43.69,OK,30,OK,9
+511,SKU-10511,Instant Coffee 1L V7,Beverages,LTR,70.85,OK,15,OK,4
+512,SKU-10512,Potato Chips Large V5,Snacks,EA,59.8,OK,25,OK,22
+513,SKU-10513,Detergent Powder Family Pack,Home Care,EA,151.03,OK,40,OK,1
+514,SKU-10514,Dishwash Bar 5kg V4,Home Care,KG,79.69,OK,40,OK,4
+515,SKU-10515,Detergent Powder Small,Home Care,EA,84.46,OK,15,OK,3
+516,SKU-10516,Bath Soap 200g V4,Personal Care,EA,49.98,OK,30,OK,19
+517,SKU-10517,Frozen Peas Small V4,Frozen,EA,47.4,OK,50,OK,27
+518,SKU-10518,Namkeen Mix Large V5,Snacks,EA,49.26,OK,30,OK,19
+519,SKU-10519,Poha 2kg V9,Staples,KG,87.89,OK,40,OK,3
+520,SKU-10520,Butter 500ml,Dairy,LTR,49.67,OK,10,OK,51

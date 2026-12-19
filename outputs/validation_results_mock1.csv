@@ -1,0 +1,15 @@
+check_id,rule,records_checked,failed,status
+VR-01,SKU format = SKU-#####,520,0,PASS
+VR-02,SKU is unique,520,0,PASS
+VR-03,GSTIN valid & unique (when present),52,0,PASS
+VR-04,No duplicate supplier names,53,0,PASS
+VR-05,Product -> Supplier FK exists,520,0,PASS
+VR-06,Stock -> Product & Store FK exist,1677,0,PASS
+VR-07,qty_on_hand NOT NULL and >= 0,1677,0,PASS
+VR-08,last_count_date valid ISO & <= cut-over,1594,9,FAIL
+VR-09,Category in approved list,520,0,PASS
+VR-10,"UOM in (KG, LTR, EA)",520,0,PASS
+VR-11,Unique store x SKU in stock,1677,0,PASS
+VR-12,unit_cost > 0 or flagged MISSING,520,0,PASS
+VR-13,All legacy supplier IDs cross-referenced,73,0,PASS
+VR-14,Movement type in allowed list,11674,0,PASS

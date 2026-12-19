@@ -1,0 +1,54 @@
+supplier_key,supplier_code,legal_name,gstin,phone,email,city,source_rec_count,is_placeholder
+1,SUP-0001,Northstar Beverages Private Limited,29VAUSI3547G1ZA,9209747451,northstarbever@example.com,Bengaluru,2,0
+2,SUP-0002,Zuari Oral Care Enterprises,23OSJKD1090Y1Z3,9935822550,zuarioralcare@example.com,Indore,2,0
+3,SUP-0003,Coastal Frozen Foods Private Limited,33ZWASR9797Y1Z8,9925276600,coastalfrozenf@example.com,Chennai,3,0
+4,SUP-0004,Ganga Dairy Foods Pvt Ltd,07TGDCT9935C1ZI,9553035110,gangadairyfood@example.com,Delhi,1,0
+5,SUP-0005,Vaigai Rice Traders Enterprises,08BQQBS2790H1Z6,9304235259,vaigairicetrad@example.com,Jaipur,1,0
+6,SUP-0006,Ken Instant Mixes & Co,10JAJTW7865R1ZH,9958851904,keninstantmixe@example.com,Patna,2,0
+7,SUP-0007,Deccan Snacks Pvt Ltd,33RVUFA6168M1Z8,9171069472,deccansnacks@example.com,Chennai,2,0
+8,SUP-0008,Mahanadi Noodles Pvt Ltd,33WBBWK5033S1ZJ,9142672287,mahanadinoodle@example.com,Chennai,2,0
+9,SUP-0009,Narmada Edible Oils & Co,27WIRKX8517E1Z8,9249926919,narmadaedibleo@example.com,Pune,1,0
+10,SUP-0010,Damodar Plastics Private Limited,27LYXQR3041X1Z9,9644518647,damodarplastic@example.com,Pune,1,0
+11,SUP-0011,Teesta Pet Foods Enterprises,08NOITL9270N1ZH,9578796089,teestapetfoods@example.com,Jaipur,1,0
+12,SUP-0012,Chambal Pickles LLP,10GULKY8973E1Z6,9418587604,,Patna,1,0
+13,SUP-0013,Sunrise Bakers Enterprises,19YQPES3677O1ZC,9389854268,sunrisebakers@example.com,Kolkata,1,0
+14,SUP-0014,Ravi Health Foods Private Limited,07UWKQE4878F1Z5,9542697755,ravihealthfood@example.com,Delhi,3,0
+15,SUP-0015,Thar Dry Fruits Private Limited,29MCJZU4923B1Z7,9709194872,thardryfruits@example.com,Bengaluru,1,0
+16,SUP-0016,Sharavati Sauces Private Limited,29KVHFU6279O1ZE,9574765466,sharavatisauce@example.com,Bengaluru,1,0
+17,SUP-0017,Krishna Cold Drinks LLP,07WWFVL6000Z1Z7,9339362341,,Delhi,1,0
+18,SUP-0018,Periyar Coconut Products Pvt Ltd,33HPSFQ5325Q1ZF,9369639388,periyarcoconut@example.com,Chennai,1,0
+19,SUP-0019,Rihand Eggs & Poultry Enterprises,27FKIMB7883M1ZI,9846812123,rihandeggspoul@example.com,Mumbai,3,0
+20,SUP-0020,Tapti Confectionery Pvt Ltd,29KPNYF6147H1Z8,9524971817,tapticonfectio@example.com,Bengaluru,1,0
+21,SUP-0021,Sutlej Frozen Desserts Pvt Ltd,23BJYZB6862G1Z7,9816114302,sutlejfrozende@example.com,Indore,3,0
+22,SUP-0022,Mandovi Cashews Pvt Ltd,07RFFAG8784T1Z2,9588999385,mandovicashews@example.com,Delhi,1,0
+23,SUP-0023,Himgiri Spices Private Limited,33VQWPS1750V1Z7,9930075810,himgirispices@example.com,Chennai,1,0
+24,SUP-0024,Subarnarekha Tissues Enterprises,19KKHDK7211V1Z5,9760904107,subarnarekhati@example.com,Kolkata,1,0
+25,SUP-0025,Godavari Sugars Pvt Ltd,10YWEMF7570B1Z5,9506919288,godavarisugars@example.com,Patna,1,0
+26,SUP-0026,Beas Cereals Pvt Ltd,10TIYUW5065I1Z5,9945436943,beascereals@example.com,Patna,2,0
+27,SUP-0027,Aravali Fresh Produce Pvt Ltd,09HEASS9201Y1Z5,9645119047,aravalifreshpr@example.com,Lucknow,2,0
+28,SUP-0028,Kabini Breakfast Foods & Co,27MXUEC9445V1ZJ,9459905654,kabinibreakfas@example.com,Pune,3,0
+29,SUP-0029,Malwa Wheat Mills LLP,33DFIPF4608A1Z2,9860038427,malwawheatmill@example.com,Chennai,1,0
+30,SUP-0030,Gomti Biscuits Pvt Ltd,10QVBID5291F1ZE,9692362342,gomtibiscuits@example.com,Patna,1,0
+31,SUP-0031,Lotus Home Care Enterprises,27OGPXK4593E1ZG,9629908599,lotushomecare@example.com,Pune,2,0
+32,SUP-0032,Penna Cleaning Supplies Pvt Ltd,10WGPZA8119L1ZA,9568574364,pennacleanings@example.com,Patna,2,0
+33,SUP-0033,Sahyadri Agro Products Pvt Ltd,10CGPOS9928N1Z7,9582334538,sahyadriagropr@example.com,Patna,3,0
+34,SUP-0034,Kosi Masala House Pvt Ltd,33ROYCW5333D1Z3,9897163846,kosimasalahous@example.com,Chennai,1,0
+35,SUP-0035,Bluebay Personal Care Pvt Ltd,19WWJLV3664L1ZB,9324956459,bluebaypersona@example.com,Kolkata,1,0
+36,SUP-0036,Kaveri Grains LLP,07CWPUS9785D1ZC,9184611066,kaverigrains@example.com,Delhi,1,0
+37,SUP-0037,Sabarmati Soaps Enterprises,27QLYYA2638C1ZH,9328872698,,Mumbai,1,0
+38,SUP-0038,Siang Kitchenware Pvt Ltd,08SGIXC3471H1ZC,9845122940,siangkitchenwa@example.com,Jaipur,1,0
+39,SUP-0039,Manas Organic Farms & Co,29DXEBL9518Z1ZH,9837507241,manasorganicfa@example.com,Bengaluru,1,0
+40,SUP-0040,Vindhya Pulses Pvt Ltd,07WDERP7304M1ZJ,9602564736,vindhyapulses@example.com,Delhi,1,0
+41,SUP-0041,Nilgiri Coffee Co & Co,29MUUEC8062L1ZD,9541417711,nilgiricoffeec@example.com,Bengaluru,1,0
+42,SUP-0042,Betwa Baby Care & Co,23ABWXO7049S1ZH,9259014493,betwababycare@example.com,Indore,1,0
+43,SUP-0043,Brahmaputra Tea Estates Pvt Ltd,10BAINH8953G1ZH,9242068763,brahmaputratea@example.com,Patna,1,0
+44,SUP-0044,Konkan Seafoods & Co,33LFOSF6107M1ZB,9570406376,konkanseafoods@example.com,Chennai,1,0
+45,SUP-0045,Lohit Stationery Enterprises,27WLTVH9540P1Z7,9394846763,lohitstationer@example.com,Mumbai,1,0
+46,SUP-0046,Yamuna Packaged Water Pvt Ltd,27POTBP9238Q1Z5,9161073976,,Pune,1,0
+47,SUP-0047,Barak Batteries Pvt Ltd,23EYNBG2988O1Z4,9960514523,barakbatteries@example.com,Indore,1,0
+48,SUP-0048,Pench Honey Works Private Limited,33DJBGH8179R1Z9,9756783995,penchhoneywork@example.com,Chennai,1,0
+49,SUP-0049,Satpura Detergents LLP,33DEMWB2604B1ZH,9997677788,satpuradeterge@example.com,Chennai,1,0
+50,SUP-0050,Shivalik Juices Enterprises,07HQPDT9837Y1ZG,9100614068,shivalikjuices@example.com,Delhi,1,0
+51,SUP-0051,Indus Paper Products Pvt Ltd,07TVZND8787R1Z5,9384602384,induspaperprod@example.com,Delhi,1,0
+52,SUP-0052,Tungabhadra Ghee Enterprises,10FIWZH9346M1ZH,9455569462,tungabhadraghe@example.com,Patna,1,0
+53,SUP-9999,Unknown Supplier - Pending Review,,,,,0,1

@@ -1,0 +1,5 @@
+source_table,legacy_rows,rows_with_issues,rows_with_high_severity,clean_on_arrival_pct
+suppliers,73,21,0,71.2
+products,538,266,27,50.6
+stock_on_hand,1601,869,124,45.7
+ALL,2212,1156,151,47.7

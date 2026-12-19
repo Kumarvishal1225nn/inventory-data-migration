@@ -1,0 +1,5 @@
+store_code,legacy_qty,orphans_rejected,negatives_zeroed,blanks_and_missing_derived,target_qty,unexplained_diff
+PAT01,36618,92,712,2943,40181,0
+PAT02,39736,0,651,3447,43834,0
+RAN01,36415,0,960,3335,40710,0
+WH01,50242,0,916,4215,55373,0

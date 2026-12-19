@@ -1,0 +1,6 @@
+store_code,skus,exact_match,count_variance,negative_stock,derived_no_count,stock_accuracy_pct
+PAT01,386,307,23,28,28,79.5
+PAT02,395,304,35,26,30,77.0
+RAN01,376,287,24,34,31,76.3
+WH01,520,407,44,36,33,78.3
+ALL,1677,1305,126,124,122,77.8

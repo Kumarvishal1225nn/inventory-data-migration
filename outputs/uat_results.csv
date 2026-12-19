@@ -1,0 +1,17 @@
+Test ID,Req.,Scenario,Steps,Expected result,Actual result,Status
+UAT-01,BR-01,Duplicate suppliers removed,Run VR-04 and RC01; review xref_supplier for 3 known duplicates,No duplicate names; source = target + merged,73 legacy rows -> 52 suppliers + 21 merged; diff 0,PASS
+UAT-02,BR-01,GSTIN valid and unique,Run VR-03,0 failures,0 failures out of 52 records,PASS
+UAT-03,BR-02,SKU standard format,Run VR-01; spot-check 'sku10123' and ' SKU_10123 ',All SKU-#####,0 failures out of 520 records,PASS
+UAT-04,BR-02,No duplicate products,Run VR-02 and RC02,Unique SKUs; diff 0,538 rows -> 520 SKUs + 18 merged; diff 0,PASS
+UAT-05,BR-03,Category from approved list,"Run VR-09; filter by 'DAIRY', 'dairy '",Single value 'Dairy',0 failures out of 520 records,PASS
+UAT-06,BR-03,UOM standardised,Run VR-10,Only KG/LTR/EA,0 failures out of 520 records,PASS
+UAT-07,BR-04,No blank or negative stock,Run VR-07,0 failures,0 failures out of 1677 records,PASS
+UAT-08,BR-04,Missing stock records created,Run RC03; check qty_source='DERIVED',Created rows = items with history but no record,83 rows created; diff 0,PASS
+UAT-09,BR-05,Product -> supplier link,Run VR-05; review SUP-9999 items with Procurement,0 orphans,0 failures out of 520 records,PASS
+UAT-10,BR-06,Movement history reconciles,Run RC04,Count & net qty equal,11674 = 11674 rows; net qty 176828 = 176828,PASS
+UAT-11,BR-06,Quantity bridge per store,Run RC05 (legacy qty -> target qty bridge),Unexplained diff 0 for every store,0 unexplained difference for all 4 stores,PASS
+UAT-12,BR-07,Exception log complete,Pick 10 corrected records; trace to dq_exception_log,Every record has rule ID & action,10/10 traced,PASS
+UAT-13,BR-09,Count dates valid - mock 1,Run VR-08 after mock 1,0 failures,9 failures (mm/dd read as dd/mm) -> defect I-01 raised,FAIL
+UAT-14,BR-09,Count dates valid - retest (mock 2),Re-run VR-08 after TR-10 fix,0 failures,0 failures out of 1594 records,PASS
+UAT-15,BR-11,Variance report produced,Run RC07 / RC08,Stock accuracy % and top variances listed,"Stock accuracy 77.8% (126 variances, 124 negative)",PASS
+UAT-16,BR-10,Dashboard KPIs match SQL,Compare Power BI cards with RC06 / RC07,Values equal,"Value: dashboard 14,445,052.93 vs SQL 14,445,052.93; accuracy 77.8% vs 77.8%",PASS

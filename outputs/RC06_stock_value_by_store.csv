@@ -1,0 +1,5 @@
+store_code,store_name,sku_count,units,stock_value_inr,units_without_cost
+PAT01,FreshKart Boring Road,386,40181,3195845.01,1058
+PAT02,FreshKart Kankarbagh,395,43834,3551553.16,1787
+RAN01,FreshKart Main Road,376,40710,3135732.07,1322
+WH01,FreshKart Central Warehouse,520,55373,4561922.69,1757

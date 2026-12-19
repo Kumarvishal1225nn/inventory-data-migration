@@ -1,0 +1,5 @@
+store_key,store_code,store_name,city,store_type
+1,PAT01,FreshKart Boring Road,Patna,Store
+2,PAT02,FreshKart Kankarbagh,Patna,Store
+3,RAN01,FreshKart Main Road,Ranchi,Store
+4,WH01,FreshKart Central Warehouse,Patna,Warehouse

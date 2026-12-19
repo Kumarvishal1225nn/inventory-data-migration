@@ -1,0 +1,16 @@
+digraph G {
+rankdir=LR; graph [fontname="Helvetica", fontsize=16, labelloc=t, label="TO-BE: System-driven Replenishment & Cycle Counting", pad=0.3, nodesep=0.4, ranksep=0.35];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, width=2.1];
+edge [color="#666666"];
+n0 [label="1. ERP flags SKUs where\nqty_on_hand < reorder\nlevel (daily)\n[ERP]", fillcolor="#dff3e8"];
+n1 [label="2. Buyer reviews\nsuggested order list;\napproves / edits\n[Buyer]", fillcolor="#dff3e8"];
+n0 -> n1;
+n2 [label="3. PO sent to the single\nsupplier master record\n(email / portal)\n[ERP / Supplier]", fillcolor="#dff3e8"];
+n1 -> n2;
+n3 [label="4. Goods receipt scanned\nat dock against the PO\n(same day)\n[Warehouse]", fillcolor="#dff3e8"];
+n2 -> n3;
+n4 [label="5. Weekly cycle count on\nhandheld; variance > 10\nunits needs approval\n[Store staff]", fillcolor="#dff3e8"];
+n3 -> n4;
+n5 [label="6. Power BI dashboard\nrefreshes daily - stock\nhealth & DQ KPIs\n[Power BI]", fillcolor="#dff3e8"];
+n4 -> n5;
+}
