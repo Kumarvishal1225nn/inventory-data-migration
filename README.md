@@ -1,6 +1,6 @@
 # Inventory Data Migration & Process Improvement - IT Business Analysis Project
 
-A complete, self-made simulation of a retail inventory migration for a fictional grocery chain, **FreshKart Retail**
+A complete, end-to-end simulation of a retail inventory migration for a fictional grocery chain, **FreshKart Retail**
 (3 stores + 1 warehouse). All data is synthetic, and the data defects were added on purpose.
 
 **Stack:** Python (pandas) · SQL (SQLite) · Power BI (DAX) · Graphviz · Excel
