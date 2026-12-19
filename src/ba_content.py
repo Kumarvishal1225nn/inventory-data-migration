@@ -1,6 +1,6 @@
 """
 Single source of truth for all Business Analysis artefacts.
-Used by 04_build_ba_artefacts.py (Excel files) and 06_build_interview_pdf.py (PDF).
+Used by 04_build_ba_artefacts.py (Excel files).
 """
 
 PROJECT = "FreshKart Retail - Inventory Data Migration & Process Improvement"
